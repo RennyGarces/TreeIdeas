@@ -1,0 +1,16 @@
+{
+  "senha": "1234",
+  "central": {
+    "texto": "Início",
+    "cor": "#FF6B6B"
+  },
+  "ramos": [
+    {
+      "texto": "",
+      "titulo": "",
+      "descricao": "",
+      "cor": "#4ECDC4",
+      "filhos": []
+    }
+  ]
+}

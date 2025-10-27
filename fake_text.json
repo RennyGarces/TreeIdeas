@@ -1,0 +1,554 @@
+{
+  "senha": "1234",
+  "central": {
+    "texto": "Music Genres",
+    "cor": "#FF6B6B"
+  },
+  "ramos": [
+    {
+      "texto": "Rock",
+      "titulo": "Rock Music",
+      "descricao": "Rock music originated in the 1950s, characterized by electric guitars, strong rhythms, and rebellious themes. It evolved from rock and roll and blues.",
+      "cor": "#E63946",
+      "links": [
+        {
+          "title": "Rock History",
+          "url": "https://example.com/rock-history"
+        }
+      ],
+      "filhos": [
+        {
+          "texto": "Classic Rock",
+          "titulo": "Classic Rock",
+          "descricao": "Classic rock from the 1960s-1980s featuring bands like Led Zeppelin, The Beatles, and Pink Floyd. Known for iconic guitar riffs and timeless anthems.",
+          "cor": "#F77F00",
+          "links": [
+            {
+              "title": "Classic Rock Artists",
+              "url": "https://example.com/classic-rock"
+            }
+          ],
+          "filhos": [
+            {
+              "texto": "Progressive Rock",
+              "titulo": "Progressive Rock",
+              "descricao": "Complex compositions with unusual time signatures, extended instrumental sections, and conceptual albums. Pioneers include Yes, Genesis, and King Crimson.",
+              "cor": "#FCBF49",
+              "filhos": [
+                {
+                  "texto": "Art Rock",
+                  "titulo": "Art Rock",
+                  "descricao": "Experimental rock blending classical music elements, avant-garde techniques, and theatrical performances. Key artists: David Bowie, Roxy Music, Kate Bush.",
+                  "cor": "#EAE2B7",
+                  "filhos": [
+                    {
+                      "texto": "Glam Rock",
+                      "titulo": "Glam Rock",
+                      "descricao": "Flamboyant costumes, theatrical performances, and catchy melodies. Popular in the 1970s with T. Rex, David Bowie, and Queen leading the movement.",
+                      "cor": "#D4A5A5",
+                      "filhos": [
+                        {
+                          "texto": "Glitter Rock",
+                          "titulo": "Glitter Rock",
+                          "descricao": "American variant of glam rock with emphasis on visual spectacle, platform boots, and sequined outfits. Gary Glitter and The New York Dolls exemplify this style.",
+                          "cor": "#9B6B6B",
+                          "filhos": [
+                            {
+                              "texto": "Glam Metal",
+                              "titulo": "Glam Metal",
+                              "descricao": "1980s fusion of glam rock's visual style with heavy metal's sound. Bands like Mötley Crüe, Poison, and Def Leppard dominated MTV with big hair and power ballads.",
+                              "cor": "#735D78",
+                              "filhos": [
+                                {
+                                  "texto": "Pop Metal",
+                                  "titulo": "Pop Metal",
+                                  "descricao": "Radio-friendly metal with catchy hooks and polished production. Bon Jovi and Europe achieved massive commercial success with anthemic sing-alongs.",
+                                  "cor": "#B392AC",
+                                  "filhos": [
+                                    {
+                                      "texto": "Hair Metal",
+                                      "titulo": "Hair Metal",
+                                      "descricao": "Subset of glam metal known for teased hair, tight pants, and makeup. Warrant, Winger, and Whitesnake created power ballads and party anthems for the MTV generation.",
+                                      "cor": "#D4AFCD",
+                                      "filhos": [
+                                        {
+                                          "texto": "Sleaze Rock",
+                                          "titulo": "Sleaze Rock",
+                                          "descricao": "Grittier, rawer approach to glam metal with street-level attitude and blues influences. Guns N' Roses, L.A. Guns, and Faster Pussycat brought danger back to the Sunset Strip scene.",
+                                          "cor": "#E8C4C4",
+                                          "filhos": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "Hard Rock",
+          "titulo": "Hard Rock",
+          "descricao": "Heavier sound with distorted guitars, powerful drums, and aggressive vocals. AC/DC, Deep Purple, and Aerosmith defined the genre with high-energy performances.",
+          "cor": "#F4A261",
+          "filhos": [
+            {
+              "texto": "Heavy Metal",
+              "titulo": "Heavy Metal",
+              "descricao": "Loud, aggressive music with heavily distorted guitars and emphatic rhythms. Black Sabbath pioneered the sound, followed by Iron Maiden and Judas Priest.",
+              "cor": "#E76F51",
+              "filhos": [
+                {
+                  "texto": "Thrash Metal",
+                  "titulo": "Thrash Metal",
+                  "descricao": "Fast tempos, low-register guitar riffs, and aggressive drumming. The 'Big Four' - Metallica, Slayer, Megadeth, Anthrax - dominated the 1980s underground scene.",
+                  "cor": "#264653",
+                  "filhos": [
+                    {
+                      "texto": "Death Metal",
+                      "titulo": "Death Metal",
+                      "descricao": "Extreme metal with growled vocals, blast beats, and complex song structures. Death, Morbid Angel, and Cannibal Corpse pushed technical boundaries.",
+                      "cor": "#2A9D8F",
+                      "filhos": [
+                        {
+                          "texto": "Melodic Death Metal",
+                          "titulo": "Melodic Death Metal",
+                          "descricao": "Swedish-originated style blending death metal aggression with melodic twin guitar harmonies. In Flames, At the Gates, and Dark Tranquillity created the 'Gothenburg sound'.",
+                          "cor": "#E9C46A",
+                          "filhos": [
+                            {
+                              "texto": "Metalcore",
+                              "titulo": "Metalcore",
+                              "descricao": "Fusion of extreme metal and hardcore punk with breakdowns and clean/harsh vocal contrasts. Killswitch Engage and As I Lay Dying brought melodic metalcore to mainstream.",
+                              "cor": "#F4A261",
+                              "filhos": [
+                                {
+                                  "texto": "Deathcore",
+                                  "titulo": "Deathcore",
+                                  "descricao": "Brutal combination of death metal and metalcore with downtempo breakdowns. Suicide Silence and Whitechapel emphasized heaviness and technical precision.",
+                                  "cor": "#E76F51",
+                                  "filhos": [
+                                    {
+                                      "texto": "Progressive Deathcore",
+                                      "titulo": "Progressive Deathcore",
+                                      "descricao": "Technical complexity meets crushing breakdowns with jazz and progressive influences. Born of Osiris and Veil of Maya incorporated synthesizers and atmospheric elements.",
+                                      "cor": "#BC6C25",
+                                      "filhos": [
+                                        {
+                                          "texto": "Djent",
+                                          "titulo": "Djent",
+                                          "descricao": "Defined by palm-muted, syncopated guitar riffs using extended-range guitars. Meshuggah pioneered the sound; Periphery and TesseracT refined it with progressive song structures and polyrhythms.",
+                                          "cor": "#DDA15E",
+                                          "filhos": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "Alternative Rock",
+          "titulo": "Alternative Rock",
+          "descricao": "Non-mainstream rock from the 1980s-1990s that broke from conventional rock traditions. Nirvana, Radiohead, and R.E.M. brought alternative to mainstream success.",
+          "cor": "#A8DADC",
+          "filhos": [
+            {
+              "texto": "Grunge",
+              "titulo": "Grunge",
+              "descricao": "Seattle-based movement combining punk attitude with heavy metal sound. Nirvana, Pearl Jam, and Soundgarden defined early 90s rock with raw, angst-filled music.",
+              "cor": "#457B9D",
+              "filhos": [
+                {
+                  "texto": "Post-Grunge",
+                  "titulo": "Post-Grunge",
+                  "descricao": "Mainstream-friendly evolution with polished production and radio-ready hooks. Foo Fighters, Nickelback, and Creed achieved commercial success throughout the late 90s.",
+                  "cor": "#1D3557",
+                  "filhos": [
+                    {
+                      "texto": "Nu Metal",
+                      "titulo": "Nu Metal",
+                      "descricao": "Late 90s fusion of alternative metal with hip-hop, industrial, and grunge elements. Korn, Limp Bizkit, and Linkin Park dominated MTV with turntables and rap-rock hybrids.",
+                      "cor": "#E63946",
+                      "filhos": [
+                        {
+                          "texto": "Rap Metal",
+                          "titulo": "Rap Metal",
+                          "descricao": "Heavy guitars combined with rap vocals and hip-hop rhythms. Rage Against the Machine blended political lyrics with funky metal riffs, while Limp Bizkit brought it to pop culture.",
+                          "cor": "#F1FAEE",
+                          "filhos": [
+                            {
+                              "texto": "Rap Rock",
+                              "titulo": "Rap Rock",
+                              "descricao": "More rock-oriented approach to rap-metal fusion with emphasis on rock song structures. Beastie Boys, 311, and Red Hot Chili Peppers mixed funk, punk, and rap seamlessly.",
+                              "cor": "#A8DADC",
+                              "filhos": [
+                                {
+                                  "texto": "Alternative Hip Hop",
+                                  "titulo": "Alternative Hip Hop",
+                                  "descricao": "Experimental hip-hop rejecting gangsta rap conventions with diverse influences. OutKast, The Roots, and A Tribe Called Quest incorporated jazz, rock, and electronic elements.",
+                                  "cor": "#457B9D",
+                                  "filhos": [
+                                    {
+                                      "texto": "Abstract Hip Hop",
+                                      "titulo": "Abstract Hip Hop",
+                                      "descricao": "Avant-garde hip-hop with unconventional beats and stream-of-consciousness lyrics. MF DOOM, Aesop Rock, and Death Grips pushed boundaries with experimental production.",
+                                      "cor": "#1D3557",
+                                      "filhos": [
+                                        {
+                                          "texto": "Experimental Hip Hop",
+                                          "titulo": "Experimental Hip Hop",
+                                          "descricao": "Boundary-pushing hip-hop incorporating noise, electronic, and industrial elements. Death Grips, clipping., and JPEGMAFIA create abrasive, genre-defying soundscapes.",
+                                          "cor": "#2B2D42",
+                                          "filhos": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "texto": "Electronic",
+      "titulo": "Electronic Music",
+      "descricao": "Music primarily created using electronic instruments and technology. From early synthesizers to modern DAWs, electronic music encompasses countless subgenres.",
+      "cor": "#4ECDC4",
+      "links": [
+        {
+          "title": "Electronic Music Guide",
+          "url": "https://example.com/electronic"
+        }
+      ],
+      "filhos": [
+        {
+          "texto": "House",
+          "titulo": "House Music",
+          "descricao": "Four-on-the-floor beat originating in Chicago's underground clubs during the 1980s. Characterized by repetitive 4/4 beats, synthesized basslines, and soulful vocals.",
+          "cor": "#95E1D3",
+          "filhos": [
+            {
+              "texto": "Deep House",
+              "titulo": "Deep House",
+              "descricao": "Soulful, atmospheric house with jazz and funk influences. Larry Heard and Kerri Chandler created warm, emotion-filled tracks with subtle complexity.",
+              "cor": "#38B2AC",
+              "filhos": [
+                {
+                  "texto": "Tech House",
+                  "titulo": "Tech House",
+                  "descricao": "Minimal techno merged with house's groove and soul. Popularized in the late 90s by labels like Cocoon and Minus, focusing on repetitive loops and hypnotic rhythms.",
+                  "cor": "#319795",
+                  "filhos": [
+                    {
+                      "texto": "Minimal Techno",
+                      "titulo": "Minimal Techno",
+                      "descricao": "Stripped-down techno emphasizing subtle changes and space in the mix. Richie Hawtin and Robert Hood built tracks from minimal elements with maximum impact.",
+                      "cor": "#2C7A7B",
+                      "filhos": [
+                        {
+                          "texto": "Microhouse",
+                          "titulo": "Microhouse",
+                          "descricao": "Glitchy, minimal house incorporating microsampling and intricate percussion. Luomo and Akufen pioneered detailed, intimate electronic soundscapes.",
+                          "cor": "#234E52",
+                          "filhos": [
+                            {
+                              "texto": "Glitch",
+                              "titulo": "Glitch Music",
+                              "descricao": "Electronic music using digital artifacts and errors as aesthetic elements. Oval and Alva Noto transformed clicks, skips, and distortion into artistic expressions.",
+                              "cor": "#1A365D",
+                              "filhos": [
+                                {
+                                  "texto": "IDM",
+                                  "titulo": "Intelligent Dance Music",
+                                  "descricao": "Experimental electronic music for listening rather than dancing. Aphex Twin, Autechre, and Boards of Canada created complex, cerebral electronic compositions.",
+                                  "cor": "#2C5282",
+                                  "filhos": [
+                                    {
+                                      "texto": "Ambient",
+                                      "titulo": "Ambient Music",
+                                      "descricao": "Atmospheric music emphasizing tone and mood over traditional structure. Brian Eno defined the genre with albums designed to enhance environments without demanding attention.",
+                                      "cor": "#2B6CB0",
+                                      "filhos": [
+                                        {
+                                          "texto": "Dark Ambient",
+                                          "titulo": "Dark Ambient",
+                                          "descricao": "Ominous, industrial-influenced ambient creating unsettling atmospheres. Lustmord and Atrium Carceri craft cinematic soundscapes exploring themes of isolation and dread.",
+                                          "cor": "#3182CE",
+                                          "filhos": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "Techno",
+          "titulo": "Techno",
+          "descricao": "Detroit-born electronic dance music emphasizing mechanical, futuristic sounds. Juan Atkins, Derrick May, and Kevin Saunderson created the foundation in the mid-1980s.",
+          "cor": "#FFE66D",
+          "filhos": [
+            {
+              "texto": "Detroit Techno",
+              "titulo": "Detroit Techno",
+              "descricao": "Original techno sound blending Kraftwerk's electronic minimalism with funk and soul. The Belleville Three pioneered spacious, emotive tracks reflecting urban landscapes.",
+              "cor": "#FFC93C",
+              "filhos": [
+                {
+                  "texto": "Acid Techno",
+                  "titulo": "Acid Techno",
+                  "descricao": "Psychedelic techno built around Roland TB-303's squelchy, modulated basslines. Harder Edge and Chris Liberator brought acid house intensity to techno's framework.",
+                  "cor": "#FFAB4C",
+                  "filhos": [
+                    {
+                      "texto": "Acid House",
+                      "titulo": "Acid House",
+                      "descricao": "Chicago house variant featuring TB-303's distinctive sound. Phuture's 'Acid Tracks' defined the genre, sparking the Second Summer of Love in UK warehouse parties.",
+                      "cor": "#FF8E53",
+                      "filhos": [
+                        {
+                          "texto": "Balearic Beat",
+                          "titulo": "Balearic Beat",
+                          "descricao": "Eclectic mix of house, new age, and world music from Ibiza's sunset bars. DJs like José Padilla and Alfredo created laid-back, cosmopolitan soundscapes.",
+                          "cor": "#ED7D3A",
+                          "filhos": [
+                            {
+                              "texto": "Chill-Out",
+                              "titulo": "Chill-Out Music",
+                              "descricao": "Downtempo electronic for relaxation, often heard in club chill-out rooms. The KLF's 'Chill Out' album became the template for ambient electronic listening.",
+                              "cor": "#D45B12",
+                              "filhos": [
+                                {
+                                  "texto": "Downtempo",
+                                  "titulo": "Downtempo",
+                                  "descricao": "Slow-tempo electronic music incorporating trip-hop, ambient, and lounge elements. Thievery Corporation and Zero 7 created sophisticated, cosmopolitan grooves.",
+                                  "cor": "#9C4221",
+                                  "filhos": [
+                                    {
+                                      "texto": "Trip-Hop",
+                                      "titulo": "Trip-Hop",
+                                      "descricao": "Bristol-originated fusion of hip-hop, electronic, and psychedelia. Massive Attack, Portishead, and Tricky defined the moody, cinematic sound of the 90s.",
+                                      "cor": "#7C2D12",
+                                      "filhos": [
+                                        {
+                                          "texto": "Future Garage",
+                                          "titulo": "Future Garage",
+                                          "descricao": "Evolution of UK garage with ambient textures and emotional depth. Burial pioneered the sound with ghostly vocals and crackling vinyl warmth over shuffling 2-step beats.",
+                                          "cor": "#5A1F0F",
+                                          "filhos": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "Trance",
+          "titulo": "Trance Music",
+          "descricao": "Hypnotic electronic music with tempo around 130-150 BPM featuring melodic phrases and musical form building up and down. Emerged in Germany in the early 1990s.",
+          "cor": "#B19CD9",
+          "filhos": [
+            {
+              "texto": "Progressive Trance",
+              "titulo": "Progressive Trance",
+              "descricao": "Deeper, more gradual trance with evolving textures and subtle builds. Sasha and John Digweed crafted extended journeys through carefully layered soundscapes.",
+              "cor": "#9575CD",
+              "filhos": [
+                {
+                  "texto": "Psytrance",
+                  "titulo": "Psychedelic Trance",
+                  "descricao": "High-energy, psychedelic electronic music from Goa's beach parties. Infected Mushroom and Astrix create mind-bending sonic experiences with complex layering.",
+                  "cor": "#7E57C2",
+                  "filhos": [
+                    {
+                      "texto": "Goa Trance",
+                      "titulo": "Goa Trance",
+                      "descricao": "Original psychedelic trance from Goa, India, blending electronic with spiritual and ethnic influences. Hallucinogen and Juno Reactor pioneered cosmic soundscapes.",
+                      "cor": "#673AB7",
+                      "filhos": [
+                        {
+                          "texto": "Full-On",
+                          "titulo": "Full-On Psytrance",
+                          "descricao": "Energetic psytrance with powerful basslines and driving melodies. Infected Mushroom's earlier work and GMS defined the uplifting, peak-time festival sound.",
+                          "cor": "#5E35B1",
+                          "filhos": [
+                            {
+                              "texto": "Dark Psy",
+                              "titulo": "Dark Psytrance",
+                              "descricao": "Fast, aggressive psytrance with horror-inspired atmospheres and relentless energy. Kindzadza and Parasense create intense, nighttime forest party experiences.",
+                              "cor": "#512DA8",
+                              "filhos": [
+                                {
+                                  "texto": "Forest Psy",
+                                  "titulo": "Forest Psytrance",
+                                  "descricao": "Organic, tribal psytrance evoking deep forest atmospheres with natural sounds and earthy textures. Popular in Scandinavian outdoor festivals.",
+                                  "cor": "#4527A0",
+                                  "filhos": [
+                                    {
+                                      "texto": "Hi-Tech",
+                                      "titulo": "Hi-Tech Psytrance",
+                                      "descricao": "Extremely fast (170+ BPM) psychedelic trance with chaotic, futuristic sound design. Russian artists like Derango push boundaries with aggressive, complex production.",
+                                      "cor": "#311B92",
+                                      "filhos": [
+                                        {
+                                          "texto": "Zenonesque",
+                                          "titulo": "Zenonesque",
+                                          "descricao": "Minimal, techy psytrance with deep, rolling basslines and stripped-back production. Zenon Records artists like Sensient create hypnotic, late-night underground sounds.",
+                                          "cor": "#1A237E",
+                                          "filhos": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "texto": "Jazz",
+      "titulo": "Jazz Music",
+      "descricao": "American music form characterized by swing, blue notes, complex chords, and improvisation. Born in New Orleans early 20th century, blending African and European musical traditions.",
+      "cor": "#F38181",
+      "links": [
+        {
+          "title": "Jazz History",
+          "url": "https://example.com/jazz"
+        }
+      ],
+      "filhos": [
+        {
+          "texto": "Bebop",
+          "titulo": "Bebop",
+          "descricao": "Fast-tempo jazz developed in the 1940s emphasizing improvisation and complex harmonies. Charlie Parker and Dizzy Gillespie revolutionized jazz with virtuosic performances.",
+          "cor": "#AA96DA",
+          "filhos": [
+            {
+              "texto": "Hard Bop",
+              "titulo": "Hard Bop",
+              "descricao": "Soul-infused bebop incorporating blues, gospel, and R&B elements. Art Blakey's Jazz Messengers and Horace Silver added earthier, more accessible grooves.",
+              "cor": "#FCBAD3",
+              "filhos": [
+                {
+                  "texto": "Soul Jazz",
+                  "titulo": "Soul Jazz",
+                  "descricao": "Funky jazz emphasizing groove and blues feeling with organ, often in smaller combos. Jimmy Smith and Grant Green brought jazz to jukeboxes and dance floors.",
+                  "cor": "#FFFFD2",
+                  "filhos": [
+                    {
+                      "texto": "Jazz-Funk",
+                      "titulo": "Jazz-Funk",
+                      "descricao": "Fusion of jazz improvisation with funk's rhythmic drive and electric instruments. Herbie Hancock's 'Head Hunters' defined the accessible, groove-oriented sound.",
+                      "cor": "#A8E6CF",
+                      "filhos": [
+                        {
+                          "texto": "Acid Jazz",
+                          "titulo": "Acid Jazz",
+                          "descricao": "1980s UK movement blending jazz, funk, hip-hop, and electronic music. Jamiroquai and Brand New Heavies created danceable jazz for the club generation.",
+                          "cor": "#FFD3B6",
+                          "filhos": [
+                            {
+                              "texto": "Nu Jazz",
+                              "titulo": "Nu Jazz",
+                              "descricao": "Contemporary jazz incorporating electronic production, downtempo, and global influences. St Germain and Jazzanova modernized jazz for electronic music fans.",
+                              "cor": "#FFAAA5",
+                              "filhos": [
+                                {
+                                  "texto": "Future Jazz",
+                                  "titulo": "Future Jazz",
+                                  "descricao": "Forward-thinking jazz embracing technology, improvisation, and genre-blending. Flying Lotus and Robert Glasper push boundaries between jazz, hip-hop, and electronica.",
+                                  "cor": "#FF8B94",
+                                  "filhos": [
+                                    {
+                                      "texto": "Electro Swing",
+                                      "titulo": "Electro Swing",
+                                      "descricao": "Vintage swing and jazz samples over modern electronic beats. Parov Stelar and Caravan Palace revived 1920s-40s sounds for contemporary dance floors.",
+                                      "cor": "#FFC6D9",
+                                      "filhos": [
+                                        {
+                                          "texto": "Neo-Swing",
+                                          "titulo": "Neo-Swing",
+                                          "descricao": "1990s swing revival with jump blues and big band sounds. Big Bad Voodoo Daddy and Cherry Poppin' Daddies brought swing dancing back to mainstream culture.",
+                                          "cor": "#D4A5A5",
+                                          "filhos": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

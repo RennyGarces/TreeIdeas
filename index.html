@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="controles-idioma">
+      <button
+        onclick="toggleIdioma()"
+        class="btn-idioma"
+        id="btn-idioma"
+        title="Language / Idioma / Idioma"
+      >
+        EN
+      </button>
+    </div>
+    <div class="controles-zoom">
+      <button onclick="toggleLock()" class="btn-lock" id="btn-lock">
+        <img src="icons/padlock_open.png" alt="Lock" id="lock-icon" />
+      </button>
+      <div>
+        <button onclick="zoomOut()" class="btn-zoom-mini">−</button>
+        <span class="zoom-info-mini" id="zoom-info">100%</span>
+        <button onclick="zoomIn()" class="btn-zoom-mini">+</button>
+      </div>
+    </div>
+    <div class="controles-backup">
+      <button
+        onclick="abrirModalExemploJSON()"
+        class="btn-exemplo-json"
+        title="JSON Example / Exemplo JSON / Ejemplo JSON"
+      >
+        { }
+      </button>
+      <div class="separador-controles"></div>
+      <button
+        onclick="abrirModalBackup()"
+        class="btn-backup"
+        title="Download Backup"
+      >
+        ↓
+      </button>
+      <button
+        onclick="abrirModalRestore()"
+        class="btn-restore"
+        title="Restore Backup"
+      >
+        ↑
+      </button>
+      <button
+        onclick="abrirModalLimpar()"
+        class="btn-limpar"
+        title="Limpar Tudo"
+      >
+        ×
+      </button>
+      <div class="separador-controles"></div>
+      <button
+        onclick="abrirModalBackground()"
+        class="btn-background"
+        title="Mudar Background"
+      >
+        ▣
+      </button>
+    </div>
+    <div class="controles-desenho-btn">
+      <button
+        onclick="toggleDesenho()"
+        class="btn-desenho"
+        id="btn-desenho"
+        title="Desenhar Linhas"
+      >
+        ✎
+      </button>
+    </div>
+    <div id="controles-desenho" class="controles-desenho">
+      <button
+        onclick="setCor('#FF6B7A')"
+        class="btn-cor"
+        style="background: #ff6b7a"
+        title="Rosa"
+      ></button>
+      <button
+        onclick="setCor('#6BCF7F')"
+        class="btn-cor"
+        style="background: #6bcf7f"
+        title="Verde"
+      ></button>
+      <button
+        onclick="setCor('#6BA3FF')"
+        class="btn-cor"
+        style="background: #6ba3ff"
+        title="Azul"
+      ></button>
+      <button
+        onclick="setCor('#FFD66B')"
+        class="btn-cor"
+        style="background: #ffd66b"
+        title="Amarelo"
+      ></button>
+      <button
+        onclick="setCor('#2C2C2C')"
+        class="btn-cor"
+        style="background: #2c2c2c"
+        title="Preto"
+      ></button>
+      <div class="separador-desenho"></div>
+      <button
+        onclick="limparDesenho()"
+        class="btn-limpar-desenho"
+        title="Limpar Desenhos"
+      >
+        ×
+      </button>
+      <button
+        onclick="fecharDesenho()"
+        class="btn-fechar-desenho"
+        title="Fechar"
+      >
+        ✕
+      </button>
+    </div>
+    <canvas id="canvas-desenho" class="canvas-desenho"></canvas>
+    <div id="modal-senha" class="modal">
+      <div class="modal-content">
+        <h2 data-i18n="digiteSenha">⊙ Enter Password</h2>
+        <input
+          type="password"
+          id="input-senha"
+          placeholder="Password"
+          data-i18n="senha"
+        />
+        <div class="modal-botoes">
+          <button
+            onclick="verificarSenha()"
+            class="btn-modal btn-confirmar"
+            data-i18n="confirmar"
+          >
+            Confirm
+          </button>
+          <button
+            onclick="fecharModal()"
+            class="btn-modal btn-cancelar"
+            data-i18n="cancelar"
+          >
+            Cancel
+          </button>
+        </div>
+        <p id="erro-senha" class="erro-senha"></p>
+      </div>
+    </div>
+    <div id="modal-cores" class="modal">
+      <div class="modal-content">
+        <h2 data-i18n="selecioneCor">● Select Color</h2>
+        <div id="paleta-cores" class="paleta-cores"></div>
+        <button
+          onclick="fecharModalCores()"
+          class="btn-modal btn-cancelar"
+          data-i18n="cancelar"
+        >
+          Cancel
+        </button>
+      </div>
+    </div>
+    <div id="modal-limpar" class="modal">
+      <div class="modal-content modal-limpar-content">
+        <h2 data-i18n="limparTudo">× Clear All</h2>
+        <p class="aviso-limpar" data-i18n="limparConfirmacao">
+          ⚠ This action will delete ALL data and reset to initial state. This
+          action cannot be undone!
+        </p>
+        <div class="modal-botoes">
+          <button
+            onclick="limparTudo()"
+            class="btn-modal btn-confirmar-limpar"
+            data-i18n="limparTudo"
+          >
+            × Clear All
+          </button>
+          <button
+            onclick="fecharModalLimpar()"
+            class="btn-modal btn-cancelar"
+            data-i18n="cancelar"
+          >
+            Cancel
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="modal-link" class="modal">
+      <div class="modal-content modal-link-content">
+        <h2 data-i18n="gerenciarLinks">⇗ Manage Links</h2>
+        <div id="lista-links" class="lista-links"></div>
+        <div class="adicionar-link-form">
+          <input
+            type="text"
+            id="input-link-title"
+            placeholder="Link title"
+            class="input-link"
+            data-i18n="tituloLink"
+          />
+          <input
+            type="url"
+            id="input-link-url"
+            placeholder="https://example.com"
+            class="input-link"
+            data-i18n="urlPlaceholder"
+          />
+          <button
+            onclick="adicionarNovoLink()"
+            class="btn-modal btn-adicionar-link"
+            data-i18n="adicionarLinkBtn"
+          >
+            + Add Link
+          </button>
+        </div>
+        <div class="modal-botoes">
+          <button
+            onclick="fecharModalLink()"
+            class="btn-modal btn-confirmar"
+            data-i18n="concluir"
+          >
+            ✓ Done
+          </button>
+        </div>
+        <p id="erro-link" class="erro-senha"></p>
+      </div>
+    </div>
+    <div id="modal-background" class="modal">
+      <div class="modal-content modal-background-content">
+        <h2 data-i18n="mudarBackground">▣ Change Background</h2>
+        <label for="input-background" class="file-upload-label">
+          <span class="file-icon">▣</span>
+          <span class="file-text" data-i18n="selecioneImagem"
+            >Select image (JPG or PNG)</span
+          >
+          <input
+            type="file"
+            id="input-background"
+            accept="image/jpeg,image/png,image/jpg"
+            class="file-input"
+          />
+        </label>
+        <div class="modal-botoes">
+          <button
+            onclick="uploadBackground()"
+            class="btn-modal btn-confirmar"
+            data-i18n="aplicar"
+          >
+            ✓ Apply
+          </button>
+          <button
+            onclick="removerBackground()"
+            class="btn-modal btn-remover-link"
+          >
+            × Remover
+          </button>
+          <button
+            onclick="fecharModalBackground()"
+            class="btn-modal btn-cancelar"
+            data-i18n="cancelar"
+          >
+            Cancel
+          </button>
+        </div>
+        <p id="erro-background" class="erro-senha"></p>
+      </div>
+    </div>
+    <div id="modal-backup" class="modal">
+      <div class="modal-content modal-backup-content">
+        <h2 data-i18n="downloadBackup">↓ Download Backup</h2>
+        <input
+          type="text"
+          id="input-nome-backup"
+          placeholder="Backup name (optional)"
+          class="input-backup"
+          data-i18n="nomeBackupPlaceholder"
+        />
+        <div class="modal-botoes">
+          <button
+            onclick="downloadBackup()"
+            class="btn-modal btn-confirmar"
+            data-i18n="download"
+          >
+            ↓ Download
+          </button>
+          <button
+            onclick="fecharModalBackup()"
+            class="btn-modal btn-cancelar"
+            data-i18n="cancelar"
+          >
+            Cancel
+          </button>
+        </div>
+        <p id="erro-backup" class="erro-senha"></p>
+      </div>
+    </div>
+    <div id="modal-restore" class="modal">
+      <div class="modal-content modal-restore-content">
+        <h2 data-i18n="restoreBackup">↑ Restore Backup</h2>
+        <label for="input-file-backup" class="file-upload-label">
+          <span class="file-icon">▤</span>
+          <span class="file-text" data-i18n="selecioneArquivo"
+            >Select JSON file</span
+          >
+          <input
+            type="file"
+            id="input-file-backup"
+            accept=".json"
+            class="file-input"
+          />
+        </label>
+        <div class="modal-botoes">
+          <button
+            onclick="restaurarBackup()"
+            class="btn-modal btn-confirmar"
+            data-i18n="restaurar"
+          >
+            ↑ Restore
+          </button>
+          <button
+            onclick="fecharModalRestore()"
+            class="btn-modal btn-cancelar"
+            data-i18n="cancelar"
+          >
+            Cancel
+          </button>
+        </div>
+        <p id="erro-restore" class="erro-senha"></p>
+      </div>
+    </div>
+    <div id="modal-sucesso" class="modal">
+      <div class="modal-content modal-sucesso-content">
+        <div class="icone-sucesso">✓</div>
+        <h2 id="titulo-sucesso" data-i18n="sucesso">Success!</h2>
+        <p id="mensagem-sucesso"></p>
+        <button onclick="fecharModalSucesso()" class="btn-modal btn-confirmar">
+          OK
+        </button>
+      </div>
+    </div>
+    <div id="modal-exemplo-json" class="modal">
+      <div class="modal-content modal-exemplo-json-content">
+        <h2 data-i18n="exemploJSON">{ } JSON Example</h2>
+        <p class="descricao-exemplo" data-i18n="descricaoExemplo">
+          This is an example of the JSON format that the app accepts. You can
+          create your own mental map by writing a JSON file with this structure
+          and restoring it.
+        </p>
+        <div class="modal-botoes">
+          <button
+            onclick="copiarExemploJSON()"
+            class="btn-modal btn-confirmar"
+            data-i18n="copiar"
+          >
+            Copy
+          </button>
+          <button
+            onclick="fecharModalExemploJSON()"
+            class="btn-modal btn-cancelar"
+            data-i18n="cancelar"
+          >
+            Cancel
+          </button>
+        </div>
+        <div class="json-exemplo-container">
+          <pre id="json-exemplo-code"></pre>
+        </div>
+      </div>
+    </div>
+    <div id="canvas" class="canvas">
+      <div id="arvore" class="arvore"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
